@@ -1,6 +1,5 @@
 ---
 import '../styles/global.css';
-import LegacyRedirect from '../components/LegacyRedirect.astro';
 import { concepts, type Lang } from '../data/concepts';
 import { foundationName } from '../data/foundation';
 const { lang = 'en', concept = 'living-heritage', title } = Astro.props as { lang?: Lang; concept?: string; title: string };
@@ -17,7 +16,6 @@ const navigation = [
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <LegacyRedirect />
     <meta name="description" content={t(`Homepage design study for ${foundationName.en}. Bengal’s heritage, Isa Khan’s legacy, and a commitment to social and cultural life.`, `${foundationName.bn}ের প্রস্তাবিত হোমপেজ। বাংলার ঐতিহ্য, ঈশা খাঁর উত্তরাধিকার এবং সামাজিক ও সাংস্কৃতিক অঙ্গীকার।`)} />
     <meta name="robots" content="noindex, nofollow" />
     <meta name="theme-color" content="#173f35" />

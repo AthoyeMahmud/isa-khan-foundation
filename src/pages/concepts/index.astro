@@ -1,6 +1,5 @@
 ---
 import '../../styles/global.css';
-import LegacyRedirect from '../../components/LegacyRedirect.astro';
 import { concepts } from '../../data/concepts';
 import { foundationName } from '../../data/foundation';
 const directions = [
@@ -10,7 +9,7 @@ const directions = [
 ];
 ---
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><LegacyRedirect /><meta name="robots" content="noindex, nofollow"/><meta name="description" content={`Three responsive homepage directions for ${foundationName.en}, in English and Bangla.`}/><link rel="icon" href="/favicon.svg"/><title>Three homepage directions · {foundationName.en}</title></head>
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="robots" content="noindex, nofollow"/><meta name="description" content={`Three responsive homepage directions for ${foundationName.en}, in English and Bangla.`}/><link rel="icon" href="/favicon.svg"/><title>Three homepage directions · {foundationName.en}</title></head>
 <body>
   <a class="skip-link" href="#main">Skip to concepts</a>
   <header class="review-header wrap"><a href="/">{foundationName.en}<span lang="bn">{foundationName.bn}</span></a><p>Homepage design studies <span>October 2026</span></p></header>

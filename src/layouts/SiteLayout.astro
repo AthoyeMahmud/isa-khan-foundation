@@ -1,7 +1,6 @@
 ---
 import '../styles/global.css';
 import '../styles/site.css';
-import LegacyRedirect from '../components/LegacyRedirect.astro';
 import type { Lang } from '../data/concepts';
 import { navigation, pages, pathFor, siteOrigin } from '../data/site';
 import { channelUrl, foundationName } from '../data/foundation';
@@ -17,7 +16,6 @@ const active = (item: string) => slug === item || slug.startsWith(item + '/') ||
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <LegacyRedirect />
     <meta name="description" content={description} />
     <meta name="robots" content="noindex, nofollow" />
     <meta name="theme-color" content="#173f35" />

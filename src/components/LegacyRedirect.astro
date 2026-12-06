@@ -1,9 +1,0 @@
----
-const publicSiteUrl = import.meta.env.PUBLIC_SITE_URL;
-const destination = process.env.REDIRECT_TO_PUBLIC_SITE_URL === 'true' && publicSiteUrl
-  ? new URL(Astro.url.pathname, publicSiteUrl)
-  : undefined;
----
-{destination && destination.origin !== process.env.RENDER_EXTERNAL_URL && (
-  <meta http-equiv="refresh" content={`0; url=${destination.href}`} />
-)}
