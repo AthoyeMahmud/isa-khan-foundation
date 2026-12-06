@@ -45,6 +45,8 @@ Navigation is usable without JavaScript. The site includes a keyboard skip link,
 
 The [hosted prototype](https://isa-khan-foundation.onrender.com/) uses Render’s static hosting. Render builds `main` with `npm ci && npm run build && npm test` and publishes `dist/`. Canonical links, language alternates, social metadata and the XML sitemap use `PUBLIC_SITE_URL` if set, then `RENDER_EXTERNAL_URL`, then the local preview origin. The prototype uses `noindex`, and `robots.txt` disallows crawling.
 
+The previous Render site forwards page visits in the browser to the corresponding path on the new site. Its build sets `PUBLIC_SITE_URL=https://isa-khan-foundation.onrender.com` and `REDIRECT_TO_PUBLIC_SITE_URL=true`.
+
 ## Verification
 
 `npm test` uses Python's standard library to validate all 69 HTML files, 60 public language routes, language parity, local links, anchors, assets, HTML/XML sitemap coverage, four text downloads, complete activity indexes and source-specific publication timestamps. It also checks that delivered HTML contains no scripts, public prototype pages contain no placeholder copy, and raw private source filenames/formats have not leaked into the build.
