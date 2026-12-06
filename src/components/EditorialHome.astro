@@ -2,14 +2,16 @@
 import ArchiveObject from './ArchiveObject.astro';
 import ActivityJournal from './ActivityJournal.astro';
 import Publications from './Publications.astro';
-import { foundationProfile, heritageReferences } from '../data/foundation';
-const { lang = 'en' } = Astro.props;
+import { foundationName, foundationProfile, heritageReferences } from '../data/foundation';
+import type { Lang } from '../data/concepts';
+const { lang = 'en' } = Astro.props as { lang?: Lang };
 const t = (en: string, bn: string) => lang === 'bn' ? bn : en;
+const other = lang === 'en' ? 'bn' : 'en';
 ---
 <section class="editorial-hero wrap" id="heritage" aria-labelledby="hero-heading">
   <div class="hero-copy">
-    <h1 id="hero-heading">{t('Isha Kha\nFoundation', 'ঈশা খাঁ\nফাউন্ডেশন')}</h1>
-    <p class="hero-subtitle" lang="en">Isa Khan alias Isha Kha Foundation</p>
+    <h1 id="hero-heading">{foundationName[lang]}</h1>
+    <p class="hero-subtitle" lang={other}>{foundationName[other]}</p>
     <p class="hero-intro">{t('The foundation’s work includes heritage visits, publications, historical discussions and cultural programmes. Education and social welfare are among its founding aims.', 'ফাউন্ডেশনের কার্যক্রমের মধ্যে রয়েছে ঐতিহ্যবাহী স্থান পরিদর্শন, প্রকাশনা, ইতিহাসবিষয়ক আলোচনা ও সাংস্কৃতিক অনুষ্ঠান। শিক্ষা ও সমাজকল্যাণও প্রতিষ্ঠার লক্ষ্যগুলোর অন্তর্ভুক্ত।')}</p>
     <div class="hero-actions"><a class="button" href="#foundation">{t('Discover the foundation', 'ফাউন্ডেশন সম্পর্কে জানুন')} <span aria-hidden="true">↗</span></a><a class="text-link" href="#activities">{t('View activities', 'কার্যক্রম দেখুন')}</a></div>
   </div>
@@ -49,10 +51,9 @@ h1 {
   font-size:clamp(2.6rem,5.1vw,5rem);
   line-height:1.16;
   letter-spacing:-.045em;
-  white-space:pre-line;
 }
 .hero-subtitle {
-  font-family:'Foundation Sans',sans-serif;
+  font-family:var(--sans);
   font-size:.9rem;
   line-height:1.65;
   color:var(--copper);

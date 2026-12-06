@@ -2,7 +2,7 @@
 import ArchiveObject from './ArchiveObject.astro';
 import ActivityJournal from './ActivityJournal.astro';
 import Publications from './Publications.astro';
-import { foundationProfile, heritageReferences } from '../data/foundation';
+import { foundationName, foundationProfile, heritageReferences } from '../data/foundation';
 
 interface Props {
   lang: 'en' | 'bn';
@@ -10,6 +10,7 @@ interface Props {
 
 const { lang } = Astro.props;
 const t = (en: string, bn: string) => lang === 'bn' ? bn : en;
+const other = lang === 'en' ? 'bn' : 'en';
 
 const subjects = [
   { id: 'foundation', en: 'The foundation', bn: 'ফাউন্ডেশন' },
@@ -57,8 +58,8 @@ const subjects = [
   <div class="wrap foundation-layout">
     <div class="section-sidebar">
       <p class="section-kicker">{t('The foundation', 'ফাউন্ডেশন')}</p>
-      <p class="foundation-name">{t('Isha Kha Foundation', 'ঈশা খাঁ ফাউন্ডেশন')}</p>
-      <p class="foundation-alias">{t('Isa Khan alias Isha Kha Foundation', 'ঈশা খান ওরফে ঈশা খাঁ ফাউন্ডেশন')}</p>
+      <p class="foundation-name">{foundationName[lang]}</p>
+      <p class="foundation-translation" lang={other}>{foundationName[other]}</p>
     </div>
     <div class="foundation-statement">
       <h2 id="foundation-title">{t('Memory is a public responsibility.', 'স্মৃতিকে বাঁচিয়ে রাখা সামাজিক দায়িত্ব।')}</h2>
@@ -173,7 +174,7 @@ const subjects = [
   .foundation-layout { display: grid; grid-template-columns: 1fr 2fr; gap: 6rem; }
   .section-sidebar { max-width: 265px; }
   .foundation-name { font-family: var(--serif); font-size: 1.5rem; margin-bottom: .55rem; }
-  .foundation-alias { color: var(--muted); font-size: .92rem; line-height: 1.65; }
+  .foundation-translation { color: var(--muted); font-size: .92rem; line-height: 1.65; }
   .foundation-statement { max-width: 760px; }
   .foundation-statement > p { font-size: 1.06rem; line-height: 1.85; margin-bottom: 1.2rem; }
   .foundation-statement .text-link { display: inline-block; margin-top: .8rem; }
@@ -245,7 +246,7 @@ const subjects = [
     .foundation-section .wrap { padding-top: 3rem; padding-bottom: 3.5rem; }
     .section-sidebar { max-width: none; padding-bottom: 1.7rem; border-bottom: 1px solid var(--line); }
     .section-sidebar .section-kicker { margin-bottom: .8rem; }
-    .foundation-alias { max-width: 270px; }
+    .foundation-translation { max-width: 270px; }
     h2 { font-size: 2.4rem; margin-bottom: 1.2rem; }
     .foundation-statement > p { font-size: 1rem; }
     .archive-section .wrap { padding-top: 3rem; }

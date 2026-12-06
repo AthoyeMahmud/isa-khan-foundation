@@ -1,6 +1,6 @@
-# Isha Kha Foundation — complete bilingual prototype
+# ISA KHAN FOUNDATION · ঈশা খাঁ ফাউন্ডেশন
 
-A responsive, static Astro website for Isha Kha Foundation, subtitled “Isa Khan alias Isha Kha Foundation”. The 26 October 2026 prototype develops the revised Living heritage composition into a complete English/Bangla site. It uses semantic HTML, custom CSS and no client-side JavaScript.
+A responsive, static Astro website for ISA KHAN FOUNDATION. The site develops the Living heritage design into a complete English/Bangla website using semantic HTML, custom CSS and no client-side JavaScript.
 
 ## Run and verify
 
@@ -11,7 +11,7 @@ npm test
 npm run preview -- --port 4322
 ```
 
-The existing preview is at http://127.0.0.1:4322/. For source editing, use `npm run dev`. The generated `dist/` directory is the complete static website; it needs no application server or database.
+The local preview is at http://127.0.0.1:4322/. For source editing, use `npm run dev`. The generated `dist/` directory contains the complete static website.
 
 ## Pages
 
@@ -35,7 +35,7 @@ The source feed was reviewed to its end on 25 October 2026 and 99 posts were inv
 
 The document pages and UTF-8 downloads are substantive editorial reading editions of the supplied mission statement/memorandum, not certified certificates or verbatim legal transcriptions. Private scans, signatures, identity records, personal addresses and genealogy sheets are not distributed. The original `source/` folder stays excluded from the static build and Git.
 
-The site does not invent a board roster, government endorsement, delivered welfare services, annual accounts, office address, donation scheme, book edition or ISBN. It uses the available public record rather than filling missing facts with placeholder sections. Contact details and the alias subtitle come from the supplied foundation sign; the proposed typographic mark remains an editorial design choice for owner review before a public launch.
+The site does not invent a board roster, government endorsement, delivered welfare services, annual accounts, office address, donation scheme, book edition or ISBN. It uses the available public record rather than filling missing facts with placeholder sections. The supplied foundation sign provides the contact details and records an alternate spelling described in the registration record. The proposed typographic mark remains an editorial design choice for owner review before a public launch.
 
 ## Delivery and accessibility
 
@@ -43,7 +43,7 @@ Local, subset Noto serif/sans fonts include Bengali. Their SIL Open Font License
 
 Navigation is usable without JavaScript. The site includes a keyboard skip link, visible focus, semantic landmarks, native mobile menu, current-section indication, descriptive image text, readable document text and paired language routes. WCAG 2.2 AA is a target, not an independently certified conformance claim.
 
-The prototype remains local and deliberately noindex. `robots.txt` disallows crawling. Canonical URLs and XML sitemap URLs use `PUBLIC_SITE_URL`, defaulting to the local preview origin. A real deployment needs its actual origin and a deliberate indexing change. No public hosting, domain purchase or deployment is included in this work.
+The [hosted prototype](https://isa-khan-foundation.onrender.com/) uses Render’s static hosting. Render builds `main` with `npm ci && npm run build && npm test` and publishes `dist/`. Canonical links, language alternates, social metadata and the XML sitemap use `PUBLIC_SITE_URL` if set, then `RENDER_EXTERNAL_URL`, then the local preview origin. The prototype uses `noindex`, and `robots.txt` disallows crawling.
 
 ## Verification
 

@@ -2,9 +2,9 @@
 lang: en
 slug: foundation
 ---
-## About Isha Kha Foundation
+## About ISA KHAN FOUNDATION
 
-Isha Kha Foundation brings together an interest in Bengal’s history, the legacy of Isa Khan and contemporary cultural life. Its recorded work includes heritage visits, historical discussions, book presentations, commemorative gatherings and public engagement.
+The foundation brings together an interest in Bengal’s history, the legacy of Isa Khan and contemporary cultural life. Its recorded work includes heritage visits, historical discussions, book presentations, commemorative gatherings and public engagement.
 
 The foundation was registered on **24 May 2005**. Its supplied mission statement records the name Isha Kha Foundation and registration reference **S-4732 (853)/05**. The name displayed on the supplied foundation sign also includes the alias **Isa Khan alias Isha Kha Foundation**.
 

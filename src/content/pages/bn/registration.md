@@ -6,7 +6,8 @@ slug: documents/registration
 
 | বিষয় | নথিতে থাকা তথ্য |
 | --- | --- |
-| নাম | Isha Kha Foundation |
+| ওয়েবসাইটে ব্যবহৃত ইংরেজি নাম | ISA KHAN FOUNDATION |
+| মিশন স্টেটমেন্টে উল্লিখিত ইংরেজি নাম | Isha Kha Foundation |
 | সরবরাহকৃত সাইনবোর্ডে থাকা বিকল্প নাম | Isa Khan alias Isha Kha Foundation |
 | বাংলা নাম | ঈশা খাঁ ফাউন্ডেশন |
 | নিবন্ধনের তারিখ | ২৪ মে ২০০৫ |

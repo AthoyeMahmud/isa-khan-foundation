@@ -1,8 +1,13 @@
 export const channelUrl = 'https://www.youtube.com/@Isakhanfoundation/posts';
 
+export const foundationName = {
+  en: 'ISA KHAN FOUNDATION',
+  bn: 'ঈশা খাঁ ফাউন্ডেশন',
+};
+
 export const foundationProfile = {
-  en: 'Registered on 24 May 2005, Isha Kha Foundation connects Bengal’s heritage and Isa Khan’s legacy with public life through publications, cultural programmes and historical discussion. Its channel identifies Nasima Sultana (Ratna) as founder and chairperson. Education and social welfare are also among its founding aims.',
-  bn: '২০০৫ সালের ২৪ মে নিবন্ধিত ঈশা খাঁ ফাউন্ডেশন প্রকাশনা, সাংস্কৃতিক অনুষ্ঠান ও ইতিহাসবিষয়ক আলোচনার মাধ্যমে বাংলার ঐতিহ্য ও ঈশা খাঁর উত্তরাধিকারকে জনজীবনের সঙ্গে যুক্ত করে। ফাউন্ডেশনের চ্যানেলে নাসিমা সুলতানা (রত্না) প্রতিষ্ঠাতা ও চেয়ারপারসন হিসেবে পরিচিত। শিক্ষা ও সমাজকল্যাণও প্রতিষ্ঠার লক্ষ্যগুলোর অন্তর্ভুক্ত।',
+  en: `Registered on 24 May 2005, ${foundationName.en} connects Bengal’s heritage and Isa Khan’s legacy with public life through publications, cultural programmes and historical discussion. Its channel identifies Nasima Sultana (Ratna) as founder and chairperson. Education and social welfare are also among its founding aims.`,
+  bn: `২০০৫ সালের ২৪ মে নিবন্ধিত ${foundationName.bn} প্রকাশনা, সাংস্কৃতিক অনুষ্ঠান ও ইতিহাসবিষয়ক আলোচনার মাধ্যমে বাংলার ঐতিহ্য ও ঈশা খাঁর উত্তরাধিকারকে জনজীবনের সঙ্গে যুক্ত করে। ফাউন্ডেশনের চ্যানেলে নাসিমা সুলতানা (রত্না) প্রতিষ্ঠাতা ও চেয়ারপারসন হিসেবে পরিচিত। শিক্ষা ও সমাজকল্যাণও প্রতিষ্ঠার লক্ষ্যগুলোর অন্তর্ভুক্ত।`,
 };
 
 export const activities = [

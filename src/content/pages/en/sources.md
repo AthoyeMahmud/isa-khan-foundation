@@ -8,7 +8,7 @@ This website brings together three kinds of material: the foundation’s supplie
 
 ## Institutional papers
 
-The supplied English mission statement and Bangla memorandum support the summaries of the foundation’s name, registration reference, institutional character and founding aims. A supplied foundation sign is the source for the alias subtitle and published contact details. The document reading editions are editorial summaries; original private scans and signatures are not distributed here.
+The supplied English mission statement and Bangla memorandum support the summaries of the foundation’s recorded name, registration reference, institutional character and founding aims. A supplied foundation sign records an alternate spelling and the published contact details. The document reading editions are editorial summaries that omit private scans and signatures.
 
 [Read the institutional documents](/en/documents/).
 

@@ -215,7 +215,7 @@ section,footer {
 }
 .brand small {
   display: block;
-  font-size: .55rem;
+  font-size: .7rem;
   color: var(--muted);
   margin-top: .2rem;
 }
@@ -378,7 +378,7 @@ section,footer {
     font-size: .93rem;
   }
   .brand small {
-    font-size: .48rem;
+    font-size: .65rem;
     max-width: 30ch;
     line-height: 1.5;
   }

@@ -1,6 +1,7 @@
 ---
 import '../../styles/global.css';
 import { concepts } from '../../data/concepts';
+import { foundationName } from '../../data/foundation';
 const directions = [
  { title:'Living heritage', bn:'জীবন্ত ঐতিহ্য', composition:'The editorial approach', desc:'A generous opening, an archival portrait and a calm reading rhythm. The history and the foundation’s present-day purpose share the page.', fit:'Best for a balanced institutional identity.' },
  { title:'The public record', bn:'ইতিহাসের দলিল', composition:'The reading-room approach', desc:'A forest-green opening and a subject index lead into an open collection. Documents and their context become the visual language.', fit:'Best for an archive and research-led identity.' },
@@ -8,10 +9,10 @@ const directions = [
 ];
 ---
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="robots" content="noindex, nofollow"/><meta name="description" content="Three responsive homepage directions for Isha Kha Foundation, in English and Bangla."/><link rel="icon" href="/favicon.svg"/><title>Three homepage directions · Isha Kha Foundation</title></head>
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="robots" content="noindex, nofollow"/><meta name="description" content={`Three responsive homepage directions for ${foundationName.en}, in English and Bangla.`}/><link rel="icon" href="/favicon.svg"/><title>Three homepage directions · {foundationName.en}</title></head>
 <body>
   <a class="skip-link" href="#main">Skip to concepts</a>
-  <header class="review-header wrap"><a href="/">Isha Kha Foundation<span>Isa Khan alias Isha Kha Foundation</span></a><p>Homepage design studies <span>October 2026</span></p></header>
+  <header class="review-header wrap"><a href="/">{foundationName.en}<span lang="bn">{foundationName.bn}</span></a><p>Homepage design studies <span>October 2026</span></p></header>
   <main id="main" class="wrap" tabindex="-1">
     <div class="review-intro"><div><p lang="bn">ঐতিহ্যের সাথে, মানুষের পাশে।</p><h1>Three ways to carry<br/>a legacy forward.</h1></div><div><p>One foundation. Three distinct homepage directions. Explore each in English or Bangla, then choose the composition that feels right.</p><p class="review-note">These are homepage concepts. Text, the proposed typographic mark and archival assets are subject to approval.</p></div></div>
     <div class="concept-grid">{concepts.map((concept,i)=> { const d=directions[i]; return <article>
@@ -26,7 +27,7 @@ const directions = [
 <style>
 .review-header { padding-block: 2.5rem; display: flex; justify-content: space-between; align-items: center; gap: 2rem; border-bottom: 1px solid var(--line); }
 .review-header > a { font-family: var(--serif); text-decoration: none; font-size: 1.3rem; }
-.review-header a span { font-family: var(--sans); font-size: .6rem; display: block; color: var(--muted); margin-top: .3rem; }
+.review-header a span { font-family: var(--sans); font-size: .7rem; display: block; color: var(--muted); margin-top: .3rem; }
 .review-header > p { font-size: .72rem; text-align: right; }
 .review-header p span { display: block; color: var(--muted); }
 .review-intro { display: grid; grid-template-columns: 1.4fr 1fr; gap: 10%; align-items: end; padding-block: 4.5rem; }
@@ -57,7 +58,7 @@ h1 { font-size: clamp(2.7rem, 4.8vw, 4.5rem); letter-spacing: -.045em; }
  .review-header { padding-block: 1.5rem; align-items: flex-start; gap: 1rem; }
  .review-header > a { font-size: 1rem; }
  .review-header > p { font-size: .6rem; }
- .review-header a span { font-size: .49rem; }
+ .review-header a span { font-size: .65rem; }
  .review-intro { grid-template-columns: 1fr; padding-block: 2.5rem; gap: 1.8rem; }
  .review-intro h1 { font-size: 2.7rem; }
  .concept-grid { grid-template-columns: 1fr; gap: 3rem; }

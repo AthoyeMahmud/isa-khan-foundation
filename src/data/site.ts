@@ -1,12 +1,12 @@
 import type { Lang } from './concepts';
-import { activities } from './foundation';
+import { activities, foundationName } from './foundation';
 
 export type Localized = { en: string; bn: string };
 export const languages: Lang[] = ['en', 'bn'];
 export const siteOrigin = (import.meta.env.PUBLIC_SITE_URL || process.env.RENDER_EXTERNAL_URL || 'http://127.0.0.1:4322').replace(/\/$/, '');
 export const pathFor = (lang: Lang, slug = '') => '/' + lang + '/' + (slug ? slug + '/' : '');
 export const pages = [
-  { slug: '', group: 'home', title: { en: 'Home', bn: 'হোমপেজ' }, description: { en: 'Isha Kha Foundation: Bengal’s heritage, Isa Khan’s legacy, publications and cultural activities.', bn: 'ঈশা খাঁ ফাউন্ডেশন: বাংলার ঐতিহ্য, ঈশা খাঁর উত্তরাধিকার, প্রকাশনা ও সাংস্কৃতিক কার্যক্রম।' } },
+  { slug: '', group: 'home', title: { en: 'Home', bn: 'হোমপেজ' }, description: { en: `${foundationName.en} documents Bengal’s heritage, Isa Khan’s legacy, publications and cultural activities.`, bn: `${foundationName.bn} বাংলার ঐতিহ্য, ঈশা খাঁর উত্তরাধিকার, প্রকাশনা ও সাংস্কৃতিক কার্যক্রম তুলে ধরে।` } },
   { slug: 'foundation', group: 'foundation', title: { en: 'The foundation', bn: 'ফাউন্ডেশন' }, description: { en: 'The foundation’s background, founding aims, leadership and public record since 2005.', bn: '২০০৫ সাল থেকে ফাউন্ডেশনের পরিচয়, প্রতিষ্ঠার লক্ষ্য, নেতৃত্ব ও প্রকাশ্য কার্যক্রম।' } },
   { slug: 'heritage', group: 'heritage', title: { en: 'Bengal’s heritage', bn: 'বাংলার ঐতিহ্য' }, description: { en: 'Read about Isa Khan, the Bara-Bhuiyans and the river landscape of Bhati.', bn: 'ঈশা খাঁ, বারো ভুঁইয়া ও ভাটির নদীময় ভূপ্রকৃতি সম্পর্কে পড়ুন।' } },
   { slug: 'heritage/isa-khan', group: 'heritage', title: { en: 'Isa Khan and the Bara-Bhuiyans', bn: 'ঈশা খাঁ ও বারো ভুঁইয়া' }, description: { en: 'A short historical introduction with named sources and a chronology.', bn: 'নামযুক্ত তথ্যসূত্র ও কালপঞ্জিসহ সংক্ষিপ্ত ঐতিহাসিক পরিচয়।' } },
@@ -18,7 +18,7 @@ export const pages = [
   { slug: 'documents', group: 'documents', title: { en: 'Institutional documents', bn: 'প্রাতিষ্ঠানিক নথি' }, description: { en: 'Read the founding aims and registration record in accessible editorial summaries.', bn: 'পাঠযোগ্য সম্পাদকীয় সারসংক্ষেপে প্রতিষ্ঠার লক্ষ্য ও নিবন্ধনের তথ্য পড়ুন।' } },
   { slug: 'documents/founding-aims', group: 'documents', title: { en: 'Founding aims', bn: 'প্রতিষ্ঠার লক্ষ্য' }, description: { en: 'Heritage, research, education, social welfare and culture in the supplied memorandum.', bn: 'সরবরাহকৃত সংঘস্মারকে ঐতিহ্য, গবেষণা, শিক্ষা, সমাজকল্যাণ ও সংস্কৃতিবিষয়ক লক্ষ্য।' } },
   { slug: 'documents/registration', group: 'documents', title: { en: 'Registration record', bn: 'নিবন্ধনের তথ্য' }, description: { en: 'The foundation’s recorded name, registration date and reference.', bn: 'ফাউন্ডেশনের নথিভুক্ত নাম, নিবন্ধনের তারিখ ও নম্বর।' } },
-  { slug: 'contact', group: 'contact', title: { en: 'Contact the foundation', bn: 'যোগাযোগ' }, description: { en: 'Contact Isha Kha Foundation about its work, heritage material, publications or source corrections.', bn: 'কার্যক্রম, ঐতিহ্যবিষয়ক উপকরণ, প্রকাশনা বা তথ্য সংশোধনের জন্য যোগাযোগ করুন।' } },
+  { slug: 'contact', group: 'contact', title: { en: 'Contact the foundation', bn: 'যোগাযোগ' }, description: { en: `Contact ${foundationName.en} about its work, heritage material, publications or source corrections.`, bn: 'কার্যক্রম, ঐতিহ্যবিষয়ক উপকরণ, প্রকাশনা বা তথ্য সংশোধনের জন্য যোগাযোগ করুন।' } },
   { slug: 'sources', group: 'information', title: { en: 'Sources and editorial method', bn: 'তথ্যসূত্র ও সম্পাদনা পদ্ধতি' }, description: { en: 'How historical references, public posts, dates, photographs and supplied documents are used.', bn: 'ঐতিহাসিক তথ্যসূত্র, প্রকাশ্য পোস্ট, তারিখ, আলোকচিত্র ও সরবরাহকৃত নথির ব্যবহার সম্পর্কে জানুন।' } },
   { slug: 'privacy', group: 'information', title: { en: 'Website privacy', bn: 'ওয়েবসাইটের গোপনীয়তা' }, description: { en: 'Information about browsing this website, external links and contacting the foundation.', bn: 'এই ওয়েবসাইট ব্যবহার, বাইরের লিংক ও যোগাযোগসংক্রান্ত তথ্য।' } },
   { slug: 'accessibility', group: 'information', title: { en: 'Accessibility', bn: 'প্রবেশগম্যতা' }, description: { en: 'Reading, keyboard navigation, language choices and ways to report an access difficulty.', bn: 'পড়া, কিবোর্ডে ব্যবহার, ভাষা নির্বাচন ও ব্যবহারে অসুবিধা জানানোর উপায়।' } },

@@ -6,7 +6,8 @@ slug: documents/registration
 
 | Field | Recorded information |
 | --- | --- |
-| Name | Isha Kha Foundation |
+| Current website name | ISA KHAN FOUNDATION |
+| English name in the mission statement | Isha Kha Foundation |
 | Alias on the supplied foundation sign | Isa Khan alias Isha Kha Foundation |
 | Bangla name | ঈশা খাঁ ফাউন্ডেশন |
 | Registration date | 24 May 2005 |

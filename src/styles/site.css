@@ -12,9 +12,8 @@
 .primary-navigation a[aria-current] { text-decoration: underline; text-decoration-color: var(--copper); text-decoration-thickness: 2px; text-underline-offset: .5em; }
 .mobile-menu { display: none; }
 .home-hero { display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: 9%; padding-block: 2.2rem 5rem; }
-.home-hero h1 { font-size: clamp(3rem, 5.2vw, 5rem); letter-spacing: -.045em; line-height: 1.14; }
-.home-hero h1 span { display: block; }
-.institution-subtitle { font-family: 'Foundation Sans',sans-serif; font-size: .93rem; color: var(--copper); margin-top: 1.2rem; }
+.home-hero h1 { font-size: clamp(2.8rem, 4.75vw, 4.65rem); letter-spacing: -.045em; line-height: 1.14; }
+.institution-subtitle { font-family: var(--sans); font-size: .93rem; color: var(--copper); margin-top: 1.2rem; }
 .home-introduction { max-width: 43ch; font-size: 1rem; line-height: 1.95; color: var(--muted); margin-top: 1.8rem; }
 .home-actions { display: flex; flex-wrap: wrap; gap: 1rem 1.6rem; align-items: center; margin-top: 2rem; }
 .stamp-exhibit { background: var(--green); color: var(--ivory); padding: 1.7rem 2.6rem 1.9rem; }
@@ -142,7 +141,7 @@ html[lang='bn'] .reading-body p,html[lang='bn'] .reading-body li { line-height: 
   .public-header { gap: 1rem; }
   .primary-navigation { gap: 1rem; }
   .public-header .brand strong { font-size: 1.03rem; }
-  .public-header .brand small { font-size: .58rem; }
+  .public-header .brand small { font-size: .67rem; }
   .home-hero { gap: 6%; }
   .stamp-exhibit { padding: 1.5rem; }
   .home-hero .stamp-exhibit img { height: 300px; }
@@ -173,7 +172,7 @@ html[lang='bn'] .reading-body p,html[lang='bn'] .reading-body li { line-height: 
   .public-header .brand-symbol { width: 35px; height: 44px; font-size: 1.9rem; }
   .public-header .brand { gap: .6rem; }
   .public-header .brand strong { font-size: .92rem; max-width: 20ch; }
-  .public-header .brand small { max-width: 25ch; font-size: .51rem; line-height: 1.5; }
+  .public-header .brand small { max-width: 25ch; line-height: 1.5; }
   .public-header-right { gap: .75rem; }
   .language-switch { font-size: .78rem; }
   .home-hero { grid-template-columns: 1fr; gap: 2.7rem; padding-block: 1.5rem 3rem; }
@@ -213,7 +212,7 @@ html[lang='bn'] .reading-body p,html[lang='bn'] .reading-body li { line-height: 
 }
 @media(max-width: 360px) {
   .public-header .brand strong { max-width: 13ch; font-size: .85rem; }
-  .public-header .brand small { max-width: 21ch; font-size: .46rem; }
+  .public-header .brand small { max-width: 22ch; font-size: .62rem; }
   .public-header-right { gap: .55rem; }
   .mobile-menu summary { font-size: .76rem; gap: .4rem; }
   .home-hero h1 { font-size: 2.65rem; }

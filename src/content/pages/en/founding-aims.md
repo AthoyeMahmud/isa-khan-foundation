@@ -4,7 +4,7 @@ slug: documents/founding-aims
 ---
 ## An editorial reading of the memorandum
 
-The supplied Bangla memorandum and English mission statement describe Isha Kha Foundation as a nonprofit, nonpolitical, nongovernmental voluntary and charitable organization. Its principal purpose includes research-led social, economic and humanitarian development, alongside the preservation of historical heritage.
+The supplied Bangla memorandum and English mission statement describe the foundation as a nonprofit, nonpolitical, nongovernmental voluntary and charitable organization. Its principal purpose includes research-led social, economic and humanitarian development, alongside the preservation of historical heritage.
 
 The following thematic summary preserves the range of the objectives without presenting them as completed projects. It is a reading aid, not a verbatim or certified translation of the memorandum.
 

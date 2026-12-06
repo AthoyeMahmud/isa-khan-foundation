@@ -13,6 +13,7 @@ import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / "dist"
 CONCEPTS = ("living-heritage", "public-record", "shared-future")
+FOUNDATION_NAMES = {"en": "ISA KHAN FOUNDATION", "bn": "ঈশা খাঁ ফাউন্ডেশন"}
 SECTIONS = {"main", "foundation", "heritage", "activities", "archive", "documents", "contact", "publications"}
 
 
@@ -27,6 +28,7 @@ class Document(HTMLParser):
         self.lang = None
         self.alternates = {}
         self.canonical = None
+        self.site_name = None
         self.social_image = None
         self.feed(text)
         self.close()
@@ -40,6 +42,8 @@ class Document(HTMLParser):
             self.alternates[attrs.get("hreflang")] = attrs.get("href")
         if tag == "link" and attrs.get("rel") == "canonical":
             self.canonical = attrs.get("href")
+        if tag == "meta" and attrs.get("property") == "og:site_name":
+            self.site_name = attrs.get("content")
         if tag == "meta" and attrs.get("property") == "og:image":
             self.social_image = attrs.get("content")
         if "id" in attrs:
@@ -120,6 +124,7 @@ def check_build():
                 text = path.read_text(encoding="utf-8")
                 assert not re.search(r"\b(lorem ipsum|coming soon|to be added|pending review|not yet confirmed|placeholder)\b", text, re.I), "Unfinished placeholder copy in public prototype"
                 assert not doc.tags["iframe"] and not doc.tags["form"], "Privacy description must match delivered features"
+                assert doc.site_name == FOUNDATION_NAMES[expected_lang], "Wrong localized site name"
                 assert doc.canonical and urlsplit(doc.canonical).scheme in {"http", "https"}, "Missing absolute canonical URL"
                 assert doc.social_image and urlsplit(doc.social_image).scheme in {"http", "https"}, "Missing social preview image"
                 local_target(urlsplit(doc.social_image).path, path)
@@ -167,8 +172,9 @@ def check_build():
         site_map = documents[DIST / lang / "sitemap/index.html"]
         assert {urlsplit(url).path for url in site_map.urls} >= {path for path in expected_sitemap if path.startswith("/" + lang + "/")}, "HTML sitemap is incomplete"
         for name in ("founding-aims", "registration"):
-            content = (DIST / "downloads" / lang / (name + ".txt")).read_text(encoding="utf-8")
-            assert "Isha Kha Foundation" in content and len(content) > 600, "Document reading download is empty"
+            content = (DIST / "downloads" / lang / (name + ".txt")).read_text(encoding="utf-8-sig")
+            assert len(content) > 600, "Document reading download is empty"
+            assert content.splitlines()[1] == FOUNDATION_NAMES[lang], "Wrong localized name in document download"
     assert "Disallow: /" in (DIST / "robots.txt").read_text(), "Local prototype should stay out of search indexes"
     originals = {
         path.name.casefold().encode("utf-8")
