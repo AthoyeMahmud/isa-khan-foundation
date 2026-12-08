@@ -14,6 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / "dist"
 CONCEPTS = ("living-heritage", "public-record", "shared-future")
 FOUNDATION_NAMES = {"en": "ISA KHAN FOUNDATION", "bn": "ঈশা খাঁ ফাউন্ডেশন"}
+SOCIAL_PREVIEWS = {"en": "/social-preview.png", "bn": "/social-preview-bn.png"}
 SECTIONS = {"main", "foundation", "heritage", "activities", "archive", "documents", "contact", "publications"}
 
 
@@ -127,7 +128,9 @@ def check_build():
                 assert doc.site_name == FOUNDATION_NAMES[expected_lang], "Wrong localized site name"
                 assert doc.canonical and urlsplit(doc.canonical).scheme in {"http", "https"}, "Missing absolute canonical URL"
                 assert doc.social_image and urlsplit(doc.social_image).scheme in {"http", "https"}, "Missing social preview image"
-                local_target(urlsplit(doc.social_image).path, path)
+                social_image = urlsplit(doc.social_image)
+                assert social_image.path == SOCIAL_PREVIEWS[expected_lang], "Wrong localized social preview image"
+                local_target(social_image.path, path)
                 canonical_path = urlsplit(doc.canonical).path
                 for lang in ("en", "bn"):
                     assert lang in doc.alternates, "Missing language counterpart"

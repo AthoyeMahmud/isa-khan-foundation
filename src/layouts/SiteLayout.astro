@@ -9,6 +9,7 @@ const t = (en: string, bn: string) => lang === 'bn' ? bn : en;
 const other = lang === 'en' ? 'bn' : 'en';
 const canonical = siteOrigin + pathFor(lang, slug);
 const pageTitle = `${title} · ${foundationName[lang]}`;
+const socialImage = siteOrigin + t('/social-preview.png', '/social-preview-bn.png');
 const active = (item: string) => slug === item || slug.startsWith(item + '/') || (item === 'archive' && slug === 'publications');
 ---
 <!doctype html>
@@ -29,7 +30,7 @@ const active = (item: string) => slug === item || slug.startsWith(item + '/') ||
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:locale" content={lang === 'bn' ? 'bn_BD' : 'en_GB'} />
-    <meta property="og:image" content={siteOrigin + '/social-preview.png'} />
+    <meta property="og:image" content={socialImage} />
     <meta property="og:image:type" content="image/png" />
     <meta property="og:image:width" content="1440" />
     <meta property="og:image:height" content="756" />
